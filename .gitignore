@@ -1,0 +1,23 @@
+./node_modules# Node modules & dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# WhatsApp session data (SANGAT PENTING)
+session/
+
+# Excel / CSV contact data (data pribadi)
+*.xlsx
+*.csv
+
+# Optional: output log files
+*.log
+logs/
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Environment or config secrets (kalau nanti ada)
+.env
